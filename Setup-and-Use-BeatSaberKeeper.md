@@ -12,3 +12,10 @@ Now your SteamCMD is setup and ready to download.
 # Download BeatSaber
 Next, download a BeatSaber version. For that open `Game > Download Vanilla Game`.
 Select a game version and click "Download". Alternatively you can also download all game versions, but this takes a while.
+
+# Launch Games
+1. When you now want to launch a game, first ensure that Steam is running and that the game is installed through Steam.
+2. Ensure BSK knows where your BeatSaber is installed. Go to `Tools > Settings` and set the "BeatSaber Installation Directory". You should only need to do this once.
+3. Double-click on the downloaded version in BSK you want to run.
+4. Wait for the game to launch.
+5. Enjoy your BeatSaber $your_version_here.
