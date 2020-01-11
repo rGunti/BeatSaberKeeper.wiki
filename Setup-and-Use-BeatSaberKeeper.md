@@ -1,3 +1,4 @@
+# SteamCMD
 When you first download BeatSaberKeeper, you will see a console window pop up. This is SteamCMD, a tool that allows you to download Steam games from a console. It is often used to host game servers like Garry's Mod or Counter Strike. BSK is using it to download BeatSaber for you. For this, you need to login to your Steam account.
 
 1. Let SteamCMD setup itself. It will download some stuff it needs into the `resources/steamcmd` folder.
@@ -7,3 +8,7 @@ When you first download BeatSaberKeeper, you will see a console window pop up. T
 5. If everything works as expected, you should see `Login OK` appear in the console window. Wait for it to close on its own.
 
 Now your SteamCMD is setup and ready to download.
+
+# Download BeatSaber
+Next, download a BeatSaber version. For that open `Game > Download Vanilla Game`.
+Select a game version and click "Download". Alternatively you can also download all game versions, but this takes a while.
